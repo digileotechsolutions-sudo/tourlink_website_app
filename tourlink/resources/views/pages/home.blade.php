@@ -114,8 +114,8 @@
     </div>
 </section>
 
-<section class="container-page home-section-block">
-    <div class="home-section-header">
+<section class="container-page home-section-block home-featured-section">
+    <div class="home-section-header home-featured-header">
         <div>
             <p class="eyebrow mb-2">{{ __('Featured') }}</p>
             <h2>{{ __('Trips worth planning') }}</h2>
@@ -126,7 +126,7 @@
     @if($featuredTrips->isEmpty())
         <div class="home-empty-state">{{ __('No published trips are available just yet.') }}</div>
     @else
-        <div class="home-trip-grid">
+        <div class="home-trip-grid home-featured-grid" role="region" aria-label="{{ __('Featured trips') }}" tabindex="0">
             @foreach($featuredTrips as $trip)
                 <x-trip-card :trip="$trip" />
             @endforeach
