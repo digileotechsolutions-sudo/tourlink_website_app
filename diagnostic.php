@@ -142,10 +142,14 @@ header('Content-Type: text/html; charset=utf-8');
 echo '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
     .'<meta name="viewport" content="width=device-width, initial-scale=1">'
     .'<title>TourLink 403 diagnosis</title>'
-    .'<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0f172a;color:#e2e8f0;'
-    .'margin:0;padding:2.5rem}main{max-width:52rem;margin:0 auto}h1{font-size:1.4rem;margin:0 0 1.5rem}'
+    .'<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background-color:#0f172a;'
+    .'background-image:url("images/transport-pattern.svg");background-position:right 2rem bottom 2rem;'
+    .'background-repeat:no-repeat;background-size:min(360px,42vw) auto;color:#e2e8f0;margin:0;padding:2.5rem}'
+    .'main{position:relative;z-index:1;max-width:52rem;margin:0 auto}h1{font-size:1.4rem;margin:0 0 1.5rem}'
     .'h2{font-size:1.05rem;margin:2rem 0 .5rem;color:#7dd3fc}p,li{line-height:1.65;color:#cbd5e1}'
-    .'li{margin:.2rem 0}ul{padding-left:1.25rem;margin:.5rem 0}</style></head><body><main>'
+    .'li{margin:.2rem 0}ul{padding-left:1.25rem;margin:.5rem 0}'
+    .'@media(max-width:640px){body{background-position:right -1.5rem bottom 1rem;padding:1.25rem}'
+    .'main{max-width:none}}</style></head><body><main>'
     .'<h1>TourLink 403 diagnosis</h1>';
 
 foreach ($sections as $heading => $items) {
